@@ -1,0 +1,75 @@
+# requirements.txt
+# Complete Dependencies for Real-Time Multimodal Emotion Sequence Detector
+
+# Core Scientific Computing
+numpy>=1.23.0
+scipy>=1.9.0
+pandas>=1.5.0
+scikit-learn>=1.1.0
+
+# Computer Vision & Face Detection
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+ultralytics>=8.0.0  # YOLOv10
+
+# Facial Action Units (FACS)
+py-feat>=0.4.0
+
+# Deep Learning & Models
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+
+# Data Processing & Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+plotly>=5.10.0
+
+# File I/O & Data Storage
+h5py>=3.7.0
+scikit-learn>=1.1.0
+joblib>=1.2.0
+
+# Utilities
+python-dateutil>=2.8.0
+pytz>=2022.7
+tqdm>=4.64.0
+
+# Optional: GPU Support (uncomment if using CUDA)
+# torch-cuda>=11.8
+# pytorch-cuda>=11.8
+
+# Real-Time Emotion Detection with VAD Output
+# Requirements for the EmotionVADDetector System
+
+# Core Dependencies
+opencv-python==4.8.1.78
+numpy==1.24.3
+pandas==2.0.3
+
+# Deep Learning Frameworks
+torch==2.1.0
+torchvision==0.16.0
+
+# YOLOv8 for Face Detection
+ultralytics==8.0.220
+
+# DeepFace for Emotion Recognition
+deepface==0.0.95
+
+# Additional Dependencies for DeepFace
+tensorflow==2.15.0
+keras==2.15.0
+mtcnn==0.1.1
+retina-face==0.0.13
+
+# Utilities
+Pillow==10.1.0
+requests==2.31.0
+tqdm==4.66.1
+gdown==4.7.1
+
+# Optional: For better performance
+scikit-learn==1.3.2
+matplotlib==3.8.0
+seaborn==0.13.0
